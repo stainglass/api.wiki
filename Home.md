@@ -41,5 +41,11 @@ This service will read the database and get all documents from the collection. T
 HTTP Method: GET
 HTTP Response: 200 OK
 
+## Software Stack
+
+Rest based API is developed using Spring Boot and follows REST based protocol. Here are links to the documentation.
+
+[RESTFul API](http://www.restapitutorial.com/lessons/httpmethods.html)
+
 
 
