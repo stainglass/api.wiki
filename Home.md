@@ -13,5 +13,33 @@ Visitor queue entity in the database stores list of documents that are created f
 
 To manage these functions there are three services -
 
-1. 
+1. Register a visitor 
+
+Service URL /visitors
+
+HTTP Method : Post
+HTTP Respond : 200 OK
+
+
+This services create a JSON object as stated in the data model section and submits to DB. Internally, the service connects to MongoDB or DynamoDB and stores the data.
+
+2. De-Register a visitor
+
+This service remove the identified document from the database.
+
+Service URL /visitor/{id}
+
+HTTP Method: DELETE
+HTTP Response: 200 OK
+
+This service connect to DB and removes the identified document from the collection.
+
+3. Get all waiting visitors
+
+This service will read the database and get all documents from the collection. The data will be sorted by time.
+
+HTTP Method: GET
+HTTP Response: 200 OK
+
+
 
