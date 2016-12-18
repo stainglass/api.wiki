@@ -49,3 +49,4 @@ Rest based API is developed using Java Spring Boot framework and follows REST ba
 
 [Sprint Boot](https://projects.spring.io/spring-boot/)
 
+[DynamoDB](http://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/dynamodbv2/AmazonDynamoDBClient.html)
